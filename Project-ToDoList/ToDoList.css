@@ -1,0 +1,234 @@
+#judul {
+    font-weight: bold;
+    border: solid 2.3px;
+    height: 4rem;
+    font-size: 2.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(157, 255, 127);
+    position: relative;
+}
+
+#dform{
+    position: relative;
+    display: flex;
+    margin-top: 1.5rem;
+    margin-left: 0.6rem;
+    font-weight: bold;
+    font-size: 2.2rem;
+    gap: 5%;
+    justify-content: space-between;
+    margin-right: 2rem;
+}
+#dinput1, #dinput2   {
+    display: flex;
+    gap: 0.5rem;
+    align-items:flex-end ;
+}
+
+
+
+input{
+    width: 100%;
+    border: solid 1.8px;
+    height: 2.5rem;
+    font-size: 1.2rem;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+#lform1{
+    margin-left: 2.2rem;
+    white-space: nowrap;
+}
+#lform2{
+    margin-left: 2.1rem;
+    white-space: nowrap;
+}
+#button{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    position: relative;
+    
+
+}
+#submit {   
+    font-weight: bold;
+    border: solid 2px;
+    height: 4rem;
+    width: 13rem;
+    border-radius: 10px;
+    font-size: 1.89rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(157, 255, 127);
+    position: relative;
+
+}
+
+#submit:hover{
+    background-color: rgb(86, 173, 59);
+    
+}
+
+#dlist {
+    display: flex;
+    align-items: center;
+}
+#checklist{
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    position: relative;
+    margin-left: 10px;
+    border: solid black 1.5px;
+    border-radius: 3px;
+}
+#checklist:checked{
+    background-color: rgb(26, 255, 0);
+    border: solid rgb(0, 104, 12)  2px;
+    border-radius: 5px;
+    transform: scale(1.2);
+}
+
+#checklist:hover{
+    background-color: rgb(26, 255, 0);
+    border: solid rgb(0, 104, 12)  2px;
+    border-radius: 5px;
+    transform: scale(1.2);
+    content:"✓" ;
+}
+#checklist:checked::after {
+    content: "✓";
+    position: absolute;
+    top: -5.5px;
+    left: 0.5px;
+    color: rgb(0, 104, 12);
+    font-weight: bold;
+    
+}
+
+#del{
+    width: 60px;
+    height: 20px;
+    background-color: red;
+    margin-left: 5px;
+    border-radius: 4px;
+    border: solid black 1.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 12px;
+}
+#del:hover{
+    background-color: rgb(168, 1, 1);
+    transform: scale(1.1);
+}
+
+#submit:hover, #iform1:hover, #iform2:hover{
+    transform: scale(1.05);
+    box-shadow: aqua 2px;
+}
+
+@media screen and (min-width: 750px) and (max-width:1050px){
+    #dform{
+    position: relative;
+    display: flex;
+    margin-top: 1.5rem;
+    margin-left: 0.6rem;
+    font-weight: bold;
+    font-size: 1.5rem;
+    gap: 5%;
+    justify-content: space-between;
+    margin-right: 2rem;
+}
+}
+@media screen and (min-width: 500px) and (max-width:750px){
+    #dform{
+    position: relative;
+    display: flex;
+    margin-top: 1.5rem;
+    margin-left: 0.2rem;
+    font-weight: bold;
+    font-size: 1rem;
+    gap: 1%;
+    justify-content: space-between;
+    margin-right: 2rem;
+}
+    #lform1 {
+        margin-left: 1.2rem;
+    }
+    #lform2 {
+        margin-left: 1.3rem;
+    }
+    input{
+    width: 80%;
+    border: solid 1.8px;
+    height: 1.5rem;
+    font-size: 1.2rem;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#submit {   
+    font-weight: bold;
+    border: solid 2px;
+    height: 2rem;
+    width: 7rem;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(157, 255, 127);
+    position: relative;
+
+}
+}
+
+@media screen and (min-width: 200px) and (max-width:500px){
+    #judul{
+        font-size: 1.5rem;
+    }
+    #dform{
+    position: relative;
+    display: flex;
+    margin-top: 1.5rem;
+    margin-left: 0.2rem;
+    font-weight: bold;
+    font-size: 1rem;
+    gap: 1rem;
+    justify-content: space-between;
+    margin-right: 2rem;
+    flex-direction: column;
+}
+    #lform1 {
+        margin-left: 1.2rem;
+    }
+    #lform2 {
+        margin-left: 1.3rem;
+    }
+    input{
+    width: 80%;
+    border: solid 1.8px;
+    height: 1.5rem;
+    font-size: 1.2rem;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#submit {   
+    font-weight: bold;
+    border: solid 2px;
+    height: 2rem;
+    width: 7rem;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(157, 255, 127);
+    position: relative;
+
+}
+}
